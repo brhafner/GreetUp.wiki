@@ -3,7 +3,6 @@
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
-| nickname      	| string		| not null |
 | first_name      	| string		| not null |
 | last_name 		| string		| 		   |
 | email 			| string	    | not null, indexed, unique |
