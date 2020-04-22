@@ -1,7 +1,11 @@
 {
+
     entities: {
+
         users: {
+
             11: {
+
                 id: 11,
                     nickname: "Jason",
                     home_city_id: "SAN",
