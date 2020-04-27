@@ -1,4 +1,4 @@
-##  Users
+##  users
 
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
@@ -8,6 +8,7 @@
 | email 			| string	    | not null, indexed, unique |
 | phone_number 		| integer		|    		|
 | home_city_id 		| string	    | not null 	|
+| photo_url 			| text		| 		   |
 | session_token 	| string		|not null, unique |
 | password_digest 	| string		|not null |
 | created_at 		| datetime      |   		 |
@@ -18,15 +19,14 @@
 * index on home_city_id, unique: true
 
 
-##  hosts
+##  organizers
 
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
+| intro      		| text			| not null	 |
 | summary      		| text			| 	 |
-| intro      		| text			| 	 |
 | story 			| text			| 		   |
-| talk_topics 		| text	    	|  |
 | user_id 			| integer		|  not null, indexed, unique  |
 | created_at 		| datetime      |   		 |
 | updated_at 		| datetime      |    		|
@@ -34,36 +34,66 @@
 * index on user_id
 
 
-##  meetings
+## groups
+| column name        | data type           | constraints  |
+| ------------- |:-------------:| -----:|
+| id      			| integer		| not null, primary key |
+| organizer_id      		| integer		| not null, indexed |
+| about 			| text		        |  not null |
+| title 			| string		| not null  |
+| photo_url 			| text		        | 		   |
+| city_id 			| integer		| not null, indexed  |
+
+* index on organizer_id
+* index on city_id
+
+##  events
 
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
-| host_id      		| integer		| not null, indexed, unique |
-| start_time      	| datetime		| not null	 |
+| group_id      		| integer		| not null, indexed, unique |
+| organizer_id      		| integer		| |
+| start_time      	        | datetime		| not null	 |
 | duration 			| float			| not null, default: 120  |
-| digital 			| boolean	    | default: true |
+| max_capacity 		        | integer		| 	  |
+| digital 		 	| boolean	        | default: true |
 | address 			| string		|   |
 | city_id 			| integer		| not null, indexed  |
-| notes 			| text			| not null  |
-| created_at 		| datetime      |   |
-| updated_at 		| datetime      |    |
+| title 			| string		| not null  |
+| details 			| text			| not null  |
+| created_at 		        | datetime      |   |
+| updated_at 		        | datetime      |    |
 
-* index on host_id, unique: true
+* index on group_id, unique: true
 * index on city_id
 
 
-##  attendences
+##  groupings
 
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
-| meeting_id      	| integer		| not null, indexed, unique |
+| group_id      	| integer		| not null, indexed, unique |
 | user_id      		| datetime		| not null, indexed |
 | created_at 		| datetime      |   |
 | updated_at 		| datetime      |    |
 
-* index on meeting_id
+* index on group_id
+* index on user_id
+
+
+##  attendances
+
+| column name        | data type           | constraints  |
+| ------------- |:-------------:| -----:|
+| id      			| integer		| not null, primary key |
+| event_id      	| integer		| not null, indexed, unique |
+| user_id      		| datetime		| not null, indexed |
+| created_at 		| datetime      |   |
+| updated_at 		| datetime      |    |
+
+* index on event_id
 * index on user_id
 
 ##  cities
