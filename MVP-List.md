@@ -16,7 +16,7 @@
 ### 4. Calendar (05/06/2020, 1 day)
 - Users can search for events by date (Calendar on Group Page) 
 
-### 5. Search (05/08/2020, 7 day)
+### 5. Search (05/08/2020, 1 day)
 - Users can search by location and group info (name, description)
 
 ### 6. Heroku (05/08/2020, 0.5 days)
