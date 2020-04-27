@@ -39,8 +39,8 @@
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
 | organizer_id      		| integer		| not null, indexed |
-| about 			| text		        |  not null |
 | title 			| string		| not null  |
+| about 			| text		        |  not null |
 | photo_url 			| text		        | 		   |
 | city_id 			| integer		| not null, indexed  |
 
