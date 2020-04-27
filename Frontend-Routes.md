@@ -12,36 +12,48 @@ The following routes, defined in App, will render components between NavBar and 
 While Logged Out:
 
 * path: `/`
-  * page: Homepage
-* path: `/signin`
+  * page: splash
+* path: `/login`
   * component: Sign In        
 * path: `/signup`
   * component: Sign Up
-
+***
 While Logged In As User:
 
-* path: `/coffee-times`
-  * component: meetingsIndex
-* path: `/profile`
-  * component: meetingsIndex (filter by: user_id/upcoming)
-* path: `/profile/history`
-  * component: meetingsIndex (filter by: user_id/history)
+* path: `/groups`
+  * component: groupsIndex
+* path: `/groups/new`
+  * component: groupsForm
+* path: `/groups/groupId`
+  * component: groupShow
+***
+* path: `/groups`
+  * component: groupsIndex
+* path: `/groups/new`
+  * component: groupsForm
+* path: `/groups/groupId`
+  * component: groupShow
+***
+* path: `/groups/groupId/events`
+  * component: EventIndex
+* path: `groups/groupId/events/new`
+  * component: eventForm
+* path: `groups/groupId/eventId`
+  * component: eventShow
+***
+* path: `/profile/myGroups`
+  * component: groupIndex (filter by: groupees)
+* path: `/profile/myEvents`
+  * component: EventIndex (filter by: attendances)
 * path: `/users/edit`
   * component: UserProfile
-* path: `/tea_times/meeting_id`
-  * component: MeetingIndexItem
 
-While Logged In as Host:
+***
+Bonus While Logged In as Organizer:
 
 * path: `/profile`
-  * component: meetingsIndex (filter by: user_id/upcoming)
-  * toggle between meetings.host and meeting.attendee
-* path: `/host/profile/history`
-  * component: meetingsIndex (filter by: user_id/history)
-  * toggle between meetings.host and meeting.attendee 
-* path: `/host/users/edit`
-  * component: HostProfile
-* path: `/tea_times/new`
-  * component: MeetingForm
-* path: `/tea_times/meeting_id/edit`
-  * component: MeetingForm
+  * component: organizerProfile
+
+* path: `/host/profile/myGroups`
+  * component: groupsIndex
+
