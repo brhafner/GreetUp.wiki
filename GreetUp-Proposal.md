@@ -1,0 +1,16 @@
+Welcome to the GreetUp wiki!
+
+This is the home of GreetUp, a social networking app that brings people together around common interests.
+* Inspired by MeetUp
+* Created by Ben Hafner
+
+***
+
+[GreetUp Heroku](#) (this link doesn't work yet 💯)
+* [MVP List](https://github.com/brhafner/GreetUp/issues/2)
+* [Database Schema](https://github.com/brhafner/GreetUp/wiki/Schema)
+* [Sample State](https://github.com/brhafner/GreetUp/wiki/Sample-State)
+* [Frontend Routes](https://github.com/brhafner/GreetUp/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/brhafner/GreetUp/wiki/Backend-Routes)
+
+
