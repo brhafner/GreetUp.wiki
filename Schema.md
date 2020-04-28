@@ -75,7 +75,7 @@
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
 | group_id      	| integer		| not null, indexed, unique |
-| user_id      		| datetime		| not null, indexed |
+| user_id      		| integer		| not null, indexed |
 | created_at 		| datetime      |   |
 | updated_at 		| datetime      |    |
 
@@ -89,7 +89,7 @@
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
 | event_id      	| integer		| not null, indexed, unique |
-| user_id      		| datetime		| not null, indexed |
+| user_id      		| integer		| not null, indexed |
 | created_at 		| datetime      |   |
 | updated_at 		| datetime      |    |
 
@@ -101,7 +101,7 @@
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
 | id      			| integer		| not null, primary key |
-| name      		| integer		| not null|
+| name      		| string		| not null|
 | city_code      	| string		| not null, indexed, unique |
 | timezone      	| string		| not null |
 | created_at 		| datetime      |   |
