@@ -1,4 +1,4 @@
-##  users
+##  `**users**`
 
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
@@ -14,9 +14,9 @@
 | created_at 		| datetime      |   		 |
 | updated_at 		| datetime      |    		|
 
-* index on email, unique: true
-* index on session_token, unique: true
-* index on home_city_id, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
+* index on `home_city_id`, unique: true
 
 
 ##  organizers
