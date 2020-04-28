@@ -1,13 +1,13 @@
-##  `**users**`
+##  **`users`**
 
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
-| id      			| integer		| not null, primary key |
-| first_name      	| string		| not null |
-| last_name 		| string		| 		   |
+| `id`      			| integer		| not null, primary key |
+| `first_name`      	| string		| not null |
+| `last_name` 		| string		| 		   |
 | email 			| string	    | not null, indexed, unique |
-| phone_number 		| integer		|    		|
-| home_city_id 		| string	    | not null 	|
+| phone_number 		| string		|    		|
+| home_city_id 		| integer	    | not null 	|
 | photo_url 			| text		| 		   |
 | session_token 	| string		|not null, unique |
 | password_digest 	| string		|not null |
@@ -17,7 +17,7 @@
 * index on `email`, unique: true
 * index on `session_token`, unique: true
 * index on `home_city_id`, unique: true
-
+* `home_city_id` references `cities`
 
 ##  organizers
 
