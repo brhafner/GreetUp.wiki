@@ -3,7 +3,7 @@
 ***
 # API Endpoints
 ## users
-* `GET /api/users` - returns the user information of displayed chirps and for the User Search feature
+* `GET /api/users` - returns the user information of.....
 * `POST /api/users` - sign up
 
 ## session
@@ -12,7 +12,7 @@
 
 ## groups
 * `GET api/groups` - view all meetings
-* `POST api/groups/:id` - create a meetings
+* `POST api/groups/` - create a meetings
 * `PATCH /api/groups/:id` - edit a meeting details
 * `DELETE /api/groups/:id` - remove a meeting
 
@@ -22,10 +22,10 @@
 
 ## events
 * `GET api/events` - view all meetings
-* `POST api/event/:id` - create a meetings
-* `PATCH /api/event/:id` - edit a meeting details
-* `DELETE /api/event/:id` - remove a meeting
+* `POST api/events/` - create a meetings
+* `PATCH /api/events/:id` - edit a meeting details
+* `DELETE /api/events/:id` - remove a meeting
 
 ## attendances
-* `POST /api/events/:events_id/attendees` - join a meeting
-* `DELETE /api/events/:events_id/attendees` - drop a meeting
+* `POST /api/events/:event_id/attendees` - join a meeting
+* `DELETE /api/events/:event_id/attendees` - drop a meeting
