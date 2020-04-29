@@ -11,12 +11,12 @@ The following routes, defined in App, will render components between NavBar and 
 
 While Logged Out:
 
-* path: `/`
-  * page: splash
-* path: `/login`
-  * component: Sign In        
-* path: `/signup`
-  * component: Sign Up
+* `/`
+  * `Splash`
+* `/login`
+  * `SignIn`       
+* `/signup`
+  *  `SignUp`
 ***
 While Logged In As User:
 
@@ -24,21 +24,21 @@ While Logged In As User:
   * component: groupsIndex
 * path: `/groups/new`
   * component: groupsForm
-* path: `/groups/groupId`
+* path: `/groups/:groupId`
   * component: groupShow
 ***
 * path: `/groups`
   * component: groupsIndex
 * path: `/groups/new`
   * component: groupsForm
-* path: `/groups/groupId`
+* path: `/groups/:groupId`
   * component: groupShow
 ***
 * path: `/groups/groupId/events`
   * component: EventIndex
-* path: `groups/groupId/events/new`
+* path: `groups/:groupId/events/new`
   * component: eventForm
-* path: `groups/groupId/eventId`
+* path: `groups/:groupId/:eventId`
   * component: eventShow
 ***
 * path: `/profile/myGroups`
