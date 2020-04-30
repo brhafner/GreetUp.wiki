@@ -17,7 +17,8 @@
 - Users can search for events by date (Calendar on Group Page) 
 
 ### 5. Search (05/08/2020, 1 day)
-- Users can search by location and group info (name, description)
+- Users can search by location
+- Users can search by key word: group info (name, description)
 
 ### 6. Heroku (05/08/2020, 0.5 days)
 - Hosted on Heroku
