@@ -6,7 +6,7 @@ This is the home of GreetUp, a social networking app that brings people together
 
 ***
 
-[GreetUp Heroku](#) (this link doesn't work yet 💯)
+[GreetUp Heroku](https://greet-up.herokuapp.com/#/)
 * [MVP List](https://github.com/brhafner/GreetUp/wiki/MVP-List)
 * [Database Schema](https://github.com/brhafner/GreetUp/wiki/Schema)
 * [Sample State](https://github.com/brhafner/GreetUp/wiki/Sample-State)
