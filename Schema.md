@@ -71,7 +71,7 @@
 * `group_id` references `groups`
 * `city_id` references `cities`
 
-##  **`groupings`**
+##  **`memberships`**
 
 | column name        | data type           | constraints  |
 | ------------- |:-------------:| -----:|
@@ -81,7 +81,7 @@
 | `created_at` 		| datetime      |   |
 | `updated_at` 		| datetime      |    |
 
-* index on `group_id`
+* index on [`group_id`, `user_id`] unique: true
 * index on `user_id`
 * `group_id` references `groups`
 * `user_id` references `users`
